@@ -1,13 +1,22 @@
-=head1 Projects:
 
-=head2 active projects(code is being worked on as of right now):
-L<bird hunting game|https://github.com/TheUnknown1221/School-Projects/tree/main/2021/collage>
+# Projects:
 
-=head2 no currently working on:
-L<java test code|https://github.com/TheUnknown1221/School-Projects/tree/main/2021/java%20test%20code>
-L<test files|https://github.com/TheUnknown1221/School-Projects/tree/main/2021/test%20files>
+## active projects:
+[bird hunting game](https://github.com/TheUnknown1221/School-Projects/tree/main/2021/collage)
 
-=head2 archive:
-L<Card game|https://github.com/TheUnknown1221/School-Projects/tree/main/2021/CardGame>
-L<Dice Game|https://github.com/TheUnknown1221/School-Projects/tree/main/2021/DiceGame>
-L<Music Game|https://github.com/TheUnknown1221/School-Projects/tree/main/2021/MusicGame>
+## not currently working on:
+[java test code](https://github.com/TheUnknown1221/School-Projects/tree/main/2021/java%test%code),
+[test code](https://github.com/TheUnknown1221/School-Projects/tree/main/2021/test%file)
+
+
+## Contacts:
+Discord: bread pebbles#4248
+Email: TheUnknownTheUnmasked@protonmail.com
+
+
+## archive:
+[Card Game](https://github.com/TheUnknown1221/School-Projects/tree/main/2021/CardGame),
+[The Dice Game](https://github.com/TheUnknown1221/School-Projects/tree/main/2021/DiceGame),
+[Music guesser](https://github.com/TheUnknown1221/School-Projects/tree/main/2021/MusicGame)
+
+
